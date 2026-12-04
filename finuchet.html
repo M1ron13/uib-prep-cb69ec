@@ -7,11 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: спокойный учебник-тренер, коротко и по делу
-   IDEA: бухгалтерская книга — журнал проводок и Т-счета
-   PICTURE: большой Т-счёт с живой проводкой «Дт 1330 — Кт 3310»
-   COLOUR and TYPE: бумага книги, чернила, зелёная линовка, красный акцент на Кт; IBM Plex
-   LAYOUT: шапка с Т-счётом, липкая лента разделов, темы карточками с «показать решение» */
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfaf6,#14171a);--paper:light-dark(#ffffff,#1c2024);--ink:light-dark(#1d2226,#e7e9eb);--mut:light-dark(#5d666e,#9aa3ab);
 --rule:light-dark(#d9e6df,#2b3a33);--grn:light-dark(#0f6b4f,#5fd1a5);--red:light-dark(#b3261e,#ff8a80);--hl:light-dark(#eaf5ef,#1d2c26);--ylw:light-dark(#fff6d6,#2d2a1c)}
@@ -24,7 +19,7 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 10px;text-wrap:bal
 h3{font-size:19px;margin:26px 0 8px}h4{font-size:16px;margin:18px 0 6px}
 p{max-width:70ch}.mut{color:var(--mut)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
-.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:none}
 .tacc{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink);margin-top:8px}
 .tacc div{padding:10px 12px;min-height:150px}.tacc div:first-child{border-right:3px solid var(--ink)}
 .tacc b{display:block;font-size:13px;color:var(--mut);font-weight:600}
@@ -64,7 +59,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:700px){.hero{grid-template-columns:1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
-</style>
+nav.scroll{overflow-x:auto;scrollbar-width:none}nav.scroll a{flex:none}a.btn{text-decoration:none}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -184,7 +179,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </tbody></table>
  <div class="box">Счета для ОСМС, обесценения и дивидендов в разных лекциях разные. Если на экзамене сомневаешься в номере, пиши номер и название: «Кт 3210 Соцотчисления». За верную суть балл обычно ставят.</div>
 </section><section class="topic" id="t1">
- <span class="tag">Тема 1 · Введение, МСФО, ACCA</span>
+ <span class="tag">Тема 1. Введение, МСФО, ACCA</span>
  <h2>Введение в финансовый учёт</h2>
  <p>Вопросы лекции: цель и роль финансового учёта; пользователи финансовой отчётности и их информационные потребности; введение в МСФО; что такое ACCA и ДипИФР. Тема теоретическая: на экзамене по ней обычно спрашивают определения, состав органов МСФО, этапы принятия стандарта и кто какие решения принимает по отчётности.</p>
 
@@ -443,7 +438,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t3">
- <span class="tag">Тема 3 · Концептуальные основы финансовой отчётности</span>
+ <span class="tag">Тема 3. Концептуальные основы финансовой отчётности</span>
  <h2>Концептуальные основы представления финансовой отчётности</h2>
  <p>Вопросы лекции: 1) цель представления финансовой отчётности; 2) качественные характеристики полезной финансовой информации. Концептуальные основы — это не стандарт, а «фундамент» под всеми МСФО: из них выводятся правила конкретных стандартов, а Совет по МСФО опирается на них при разработке новых.</p>
 
@@ -656,7 +651,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t4">
- <span class="tag">Тема 4 · IAS 7, IFRS 9 (дебиторская задолженность)</span>
+ <span class="tag">Тема 4. IAS 7, IFRS 9 (дебиторская задолженность)</span>
  <h2>Денежные средства, эквиваленты, дебиторская задолженность и подотчёт</h2>
  <p>Содержание лекции: 1) классификация краткосрочных активов; 2) учёт денежных средств и их эквивалентов; 3) система внутреннего контроля движения денежных средств; 4) формы безналичных расчётов; 5) инвестиции; 6) учёт дебиторской задолженности; 7) способы учёта и методы оценки сомнительной дебиторской задолженности; дополнительно — расходы будущих периодов. Задание в классе — командировка и подотчётные суммы. Это одна из самых «задачных» тем экзамена.</p>
 
@@ -996,7 +991,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t5">
- <span class="tag">Тема 5 · МСФО (IAS) 2 «Запасы»</span>
+ <span class="tag">Тема 5. МСФО (IAS) 2 «Запасы»</span>
  <h2>Запасы</h2>
  <p>Вопросы лекции: оценка запасов; методы расчёта себестоимости запасов; формирование себестоимости; признание в качестве расходов и капитализация. Задание в классе — 9 задач: себестоимость с транспортно-заготовительными расходами (ТЗР), ФИФО и средневзвешенная стоимость, покупка и продажа товаров, авансы, возврат, списание, недостача. На экзамене эта тема почти гарантированно даёт расчётную задачу.</p>
 
@@ -1454,7 +1449,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t6">
- <span class="tag">Тема 6 · МСФО (IAS) 16</span>
+ <span class="tag">Тема 6. МСФО (IAS) 16</span>
  <h2>Основные средства</h2>
 
  <h3>Конспект лекции</h3>
@@ -1963,7 +1958,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="t7">
- <span class="tag">Тема 7 · МСФО (IAS) 38</span>
+ <span class="tag">Тема 7. МСФО (IAS) 38</span>
  <h2>Нематериальные активы</h2>
 
  <h3>Конспект лекции</h3>
@@ -2287,7 +2282,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="t8">
- <span class="tag">Тема 8 · МСФО (IAS) 36</span>
+ <span class="tag">Тема 8. МСФО (IAS) 36</span>
  <h2>Обесценение активов</h2>
 
  <h3>Конспект лекции</h3>
@@ -2638,7 +2633,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t9">
- <span class="tag">Тема 9 · Обязательства и оплата труда (нормы 2026 года)</span>
+ <span class="tag">Тема 9. Обязательства и оплата труда (нормы 2026 года)</span>
  <h2>Учёт обязательств: займы, облигации, векселя, поставщики, бюджет, заработная плата</h2>
 
  <h3>Конспект лекции</h3>
@@ -3113,7 +3108,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="t10">
- <span class="tag">Тема 10 · МСФО (IAS) 37</span>
+ <span class="tag">Тема 10. МСФО (IAS) 37</span>
  <h2>Резервы (оценочные обязательства), условные обязательства и условные активы</h2>
 
  <h3>Конспект лекции</h3>
@@ -3391,7 +3386,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="t11">
- <span class="tag">Тема 11 · Капитал и резервы</span>
+ <span class="tag">Тема 11. Капитал и резервы</span>
  <h2>Учёт собственного капитала: уставный капитал ТОО и АО, неоплаченный капитал, резервы, нераспределённая прибыль, дивиденды</h2>
 
  <h3>Конспект лекции</h3>
@@ -3687,7 +3682,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  </div>
 </section>
 <section class="topic" id="t12">
-<span class="tag">Тема 12 · IFRS 15 (ранее IAS 18)</span>
+<span class="tag">Тема 12. IFRS 15 (ранее IAS 18)</span>
 <h2>Доходы и расходы. Финансовый результат. Закрытие счетов, ОСВ, баланс</h2>
 
 <h3>Конспект лекции</h3>
@@ -4109,7 +4104,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </ul></div>
 </section>
 <section class="topic" id="t13">
-<span class="tag">Тема 13 · IFRS 9 (и IFRS 7, IAS 32)</span>
+<span class="tag">Тема 13. IFRS 9 (и IFRS 7, IAS 32)</span>
 <h2>Финансовые инструменты</h2>
 
 <h3>Конспект лекции</h3>
@@ -4398,7 +4393,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </ul></div>
 </section>
 <section class="topic" id="t14">
-<span class="tag">Тема 14 · IAS 1 (и IAS 7)</span>
+<span class="tag">Тема 14. IAS 1 (и IAS 7)</span>
 <h2>Представление финансовой отчётности</h2>
 
 <h3>Конспект лекции</h3>
@@ -4790,7 +4785,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 <section class="topic" id="quiz"><h2>Тест-тренажёр</h2>
 <p>Выбери тему или «Все темы». Нажми ответ — увидишь, верно ли, и объяснение. Цель — 85% и выше по каждой теме.</p>
-<label for="qt" style="font-weight:600">Тема:</label> <select id="qt" style="font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);min-height:44px;max-width:100%"><option value="all">Все вопросы (426)</option><option value="exam">★ Реальный билет (30)</option><option value="calc">★ Расчёты как на экзамене (183)</option><option value="t1">Тема 1. Введение</option><option value="t3">Тема 3. Концептуальные основы</option><option value="t4">Тема 4. Деньги и дебиторка</option><option value="t5">Тема 5. Запасы</option><option value="t6">Тема 6. ОС</option><option value="t7">Тема 7. НМА</option><option value="t8">Тема 8. Обесценение</option><option value="t9">Тема 9. Обязательства и зарплата</option><option value="t10">Тема 10. Резервы</option><option value="t11">Тема 11. Капитал</option><option value="t12">Тема 12. Доходы и финрезультат</option><option value="t13">Тема 13. IFRS 9</option><option value="t14">Тема 14. IAS 1</option></select>
+<label for="qt" style="font-weight:600">Тема:</label> <select id="qt" style="font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);min-height:44px;max-width:100%"><option value="all">Все вопросы (426)</option><option value="exam">Реальный билет (30)</option><option value="calc">Расчёты как на экзамене (183)</option><option value="t1">Тема 1. Введение</option><option value="t3">Тема 3. Концептуальные основы</option><option value="t4">Тема 4. Деньги и дебиторка</option><option value="t5">Тема 5. Запасы</option><option value="t6">Тема 6. ОС</option><option value="t7">Тема 7. НМА</option><option value="t8">Тема 8. Обесценение</option><option value="t9">Тема 9. Обязательства и зарплата</option><option value="t10">Тема 10. Резервы</option><option value="t11">Тема 11. Капитал</option><option value="t12">Тема 12. Доходы и финрезультат</option><option value="t13">Тема 13. IFRS 9</option><option value="t14">Тема 14. IAS 1</option></select>
 <label style="margin-left:10px"><input type="checkbox" id="qs_shuf"> перемешать</label>
 <div id="score">Верно: 0 из 0</div><div id="qs"></div><button class="btn" id="reset" type="button">Начать заново</button></section><section class="topic" id="cheat">
  <h2>Шпаргалка за час до экзамена</h2>

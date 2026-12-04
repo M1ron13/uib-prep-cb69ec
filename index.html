@@ -2,23 +2,26 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Сессия UIB — подготовка</title>
 <style>
-:root{--bg:#1d1b2e;--card:#2a2740;--ink:#f4f2ff;--mut:#a9a4c7;--acc:#8b7cf6;--y:#2fbf71}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:720px;margin:0 auto;padding:18px 16px 48px}
-h1{font-size:26px;margin:4px 0}h2{font-size:21px;margin:0 0 4px}.mut{color:var(--mut)}
-.subj{background:var(--card);border-radius:18px;padding:18px;margin:18px 0}
-.date{display:inline-block;background:#3b2f7a;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600;margin-bottom:8px}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
-a.b{display:flex;flex-direction:column;justify-content:center;min-height:72px;padding:12px 14px;border-radius:14px;color:#fff;text-decoration:none;font-weight:700}
-a.b span{font-weight:400;font-size:14px;opacity:.9}
-a.q{background:#2d6cdf}a.k{background:#14a38b}
-ol{padding-left:22px;margin:8px 0}li{margin:7px 0}b.s{color:#f5c451}
-details{background:#24213a;border-radius:12px;padding:10px 14px;margin-top:10px}summary{cursor:pointer;font-weight:600}
-.tip{border-left:4px solid var(--y);padding:8px 12px;background:#24213a;border-radius:0 12px 12px 0;margin:12px 0;font-size:16px}
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf6,#14171a);--paper:light-dark(#ffffff,#1c2024);--ink:light-dark(#1d2226,#e7e9eb);--mut:light-dark(#5d666e,#9aa3ab);
+--rule:light-dark(#d9e1dc,#2e3439);--grn:light-dark(#0f6b4f,#5fd1a5);--red:light-dark(#b3261e,#ff8a80);--hl:light-dark(#eaf5ef,#1d2c26);--bad:light-dark(#fbeceb,#2e1f1e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--grn)}.mut{color:var(--mut)}
+.wrap{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:2px 0 4px}
+.subj{border-top:1px solid var(--rule);padding:20px 0 4px}
+.date{font-size:15px;color:var(--mut)}
+.subj p{margin:4px 0 12px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+a.b{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--grn)}
+a.b span{font-weight:400;font-size:14px}
+a.q{background:var(--grn);color:var(--bg)}a.q span{opacity:.85}
+a.k{background:var(--paper);color:var(--ink)}a.k span{color:var(--mut)}
 </style></head><body><div class="wrap">
-<h1>Сессия: подготовка с телефона</h1>
+<h1>Сессия, декабрь 2026</h1>
 <div class="subj">
- <span class="date">Вт 15.12 · 14:00</span>
+ <span class="date">Вт 15.12, 14:00</span>
  <h2>Финучёт (ACCA)</h2>
  <p class="mut">Экзамен на бумаге: 35 тестовых вопросов + 4 задания (2 теории, 2 задачи по основным средствам).</p>
  <div class="btns">
@@ -28,7 +31,7 @@ details{background:#24213a;border-radius:12px;padding:10px 14px;margin-top:10px}
 </div>
 
 <div class="subj">
- <span class="date">Чт 17.12 · 10:40</span>
+ <span class="date">Чт 17.12, 10:40</span>
  <h2>Налоги</h2>
  <p class="mut">Тест в Академо, 30 минут, один верный из нескольких. Вопросы того же типа, что в тестах по лекциям, практике и в контрольной.</p>
  <div class="btns">
@@ -38,16 +41,16 @@ details{background:#24213a;border-radius:12px;padding:10px 14px;margin-top:10px}
 </div>
 
 <div class="subj">
- <span class="date">Сб 19.12 · 14:00</span>
+ <span class="date">Сб 19.12, 14:00</span>
  <h2>Философия</h2>
- <p class="mut">Вопросы в тестах — «кто что сказал», понятия и школы.</p>
+ <p class="mut">Тест: кто что сказал, понятия и школы.</p>
  <div class="btns">
-  <a class="b q" href="filo-quiz.html">Квиз<span>762 вопросов</span></a>
-  <a class="b k" href="filo.html">Конспект<span>конспект 15 тем + шпаргалка</span></a>
+  <a class="b q" href="filo-quiz.html">Квиз<span>762 вопроса</span></a>
+  <a class="b k" href="filo.html">Конспект<span>15 тем + шпаргалка</span></a>
  </div>
 </div>
 <div class="subj">
- <span class="date">Пн 21.12 · 14:00</span>
+ <span class="date">Пн 21.12, 14:00</span>
  <h2>Ценные бумаги (CFA)</h2>
  <p class="mut">Теория + задачи: акции, паи, облигации, доходность и риск.</p>
  <div class="btns">
@@ -56,7 +59,7 @@ details{background:#24213a;border-radius:12px;padding:10px 14px;margin-top:10px}
  </div>
 </div>
 <div class="subj">
- <span class="date">Ср 23.12 · 11:00</span>
+ <span class="date">Ср 23.12, 11:00</span>
  <h2>Финансовое моделирование</h2>
  <p class="mut">Excel-функции, коэффициенты, TVM, NPV/IRR, CVP, DCF.</p>
  <div class="btns">

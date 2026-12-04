@@ -7,11 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: спокойный учебник-тренер, коротко и по делу
-   IDEA: бухгалтерская книга — журнал проводок и Т-счета
-   PICTURE: большой Т-счёт с живой проводкой «Дт 1330 — Кт 3310»
-   COLOUR and TYPE: бумага книги, чернила, зелёная линовка, красный акцент на Кт; IBM Plex
-   LAYOUT: шапка с Т-счётом, липкая лента разделов, темы карточками с «показать решение» */
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfaf6,#14171a);--paper:light-dark(#ffffff,#1c2024);--ink:light-dark(#1d2226,#e7e9eb);--mut:light-dark(#5d666e,#9aa3ab);
 --rule:light-dark(#d9e6df,#2b3a33);--grn:light-dark(#0f6b4f,#5fd1a5);--red:light-dark(#b3261e,#ff8a80);--hl:light-dark(#eaf5ef,#1d2c26);--ylw:light-dark(#fff6d6,#2d2a1c)}
@@ -24,7 +19,7 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 10px;text-wrap:bal
 h3{font-size:19px;margin:26px 0 8px}h4{font-size:16px;margin:18px 0 6px}
 p{max-width:70ch}.mut{color:var(--mut)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
-.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:none}
 .tacc{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink);margin-top:8px}
 .tacc div{padding:10px 12px;min-height:150px}.tacc div:first-child{border-right:3px solid var(--ink)}
 .tacc b{display:block;font-size:13px;color:var(--mut);font-weight:600}
@@ -64,7 +59,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:700px){.hero{grid-template-columns:1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
-</style>
+nav.scroll{overflow-x:auto;scrollbar-width:none}nav.scroll a{flex:none}a.btn{text-decoration:none}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -72,7 +67,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
  <h1>Налоги и налогообложение: всё к экзамену 17 декабря</h1>
  <p>Четверг 17.12, 10:40–11:10, тест в Академо. Здесь конспект всех 15 тем по лекциям курса (Налоговый кодекс РК 2026), ставки и сроки, разобранные расчёты, ловушки тестов и разбор того, как решать каждое СРС.</p>
  <div class="facts"><span>15 тем</span><span>977 вопросов в квизе</span><span>123 реальных из Академо</span><span>МРП 2026 = 4 325 ₸</span><span>НДС 16%</span></div>
- <p><a class="btn" href="nalogi-quiz.html">Открыть квиз →</a></p>
+ <p><a class="btn" href="nalogi-quiz.html">Открыть квиз</a> <a class="btn" href="index.html" style="background:transparent;color:inherit">На главную</a></p>
 </div></header>
 <nav class="scroll" aria-label="Разделы"><a href="#method">Как готовиться</a><a href="#n1">Т1 Сущность налогов</a><a href="#n2">Т2 Правовые основы</a><a href="#n3">Т3 Администрирование и контроль</a><a href="#n4">Т4 КПН</a><a href="#n5">Т5 ИПН</a><a href="#n6">Т6 Соцналог и соцплатежи</a><a href="#n7">Т7 Спецрежимы</a><a href="#n8">Т8 НДС</a><a href="#n9">Т9 Акцизы</a><a href="#n10">Т10 Земельный налог</a><a href="#n11">Т11 Транспортный налог</a><a href="#n12">Т12 Налог на имущество</a><a href="#n13">Т13 Игорный бизнес</a><a href="#n14">Т14 Недропользователи</a><a href="#n15">Т15 Цифровизация</a><a href="#srs">Практика СРС</a><a href="#cheat">Шпаргалка</a></nav><main class="band"><div class="wrap">
 <section class="topic" id="method">
@@ -109,15 +104,15 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 
  <h3>4. План по дням</h3>
  <table class="scroll"><thead><tr><th>День</th><th>Что делать</th></tr></thead><tbody>
-  <tr><td>5.12</td><td>Квиз «★ Мои ошибки» (25 вопросов, где ты ошибся) до 100%. Темы 1–3.</td></tr>
+  <tr><td>5.12</td><td>Квиз «Мои ошибки» (25 вопросов, где ты ошибся) до 100%. Темы 1–3.</td></tr>
   <tr><td>6.12</td><td>Тема 4 КПН + квиз по теме. Повтор ошибок.</td></tr>
   <tr><td>7.12</td><td>Тема 5 ИПН и тема 6 соцплатежи + квизы.</td></tr>
   <tr><td>8.12</td><td>Тема 7 спецрежимы (самая слабая: практика 7 сдана на 20%) + квиз дважды.</td></tr>
   <tr><td>9.12</td><td>Тема 8 НДС + тема 9 акцизы.</td></tr>
   <tr><td>10.12</td><td>Темы 10–12: земельный, транспортный, имущество.</td></tr>
   <tr><td>11.12</td><td>Темы 13–15: игорный, недропользование, цифровизация.</td></tr>
-  <tr><td>12.12</td><td>«★ Расчёты» — 2 раунда по 40. Раздел «Практика: как решать СРС».</td></tr>
-  <tr><td>13.12</td><td>«★ Все реальные тесты» целиком. Всё, где меньше 85%, — повторить тему.</td></tr>
+  <tr><td>12.12</td><td>«Расчёты» — 2 раунда по 40. Раздел «Практика: как решать СРС».</td></tr>
+  <tr><td>13.12</td><td>«Все реальные тесты» целиком. Всё, где меньше 85%, — повторить тему.</td></tr>
   <tr><td>14–16.12</td><td>По 2 раунда «Всё вперемешку» в день + шпаргалка. 16.12 — только повтор и сон.</td></tr>
   <tr><td>17.12</td><td>Утром шпаргалка. Экзамен в 10:40.</td></tr>
  </tbody></table>
@@ -132,7 +127,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n1">
-<span class="tag">Тема 1 · Экономическая природа налогов</span>
+<span class="tag">Тема 1. Экономическая природа налогов</span>
 <h2>Экономическая природа налогов и основы налогообложения. Понятия НК РК</h2>
 
 <h3>Коротко о главном</h3>
@@ -238,7 +233,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n2">
-<span class="tag">Тема 2 · Правовые основы</span>
+<span class="tag">Тема 2. Правовые основы</span>
 <h2>Правовые основы налогообложения</h2>
 
 <h3>Коротко о главном</h3>
@@ -328,7 +323,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n3">
-<span class="tag">Тема 3 · Администрирование и контроль</span>
+<span class="tag">Тема 3. Администрирование и контроль</span>
 <h2>Налоговое администрирование и контроль</h2>
 
 <h3>Коротко о главном</h3>
@@ -412,7 +407,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n4">
-<span class="tag">Тема 4 · КПН</span>
+<span class="tag">Тема 4. КПН</span>
 <h2>Корпоративный подоходный налог (КПН)</h2>
 
 <h3>Коротко о главном</h3>
@@ -581,7 +576,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n5">
-<span class="tag">Тема 5 · ИПН</span>
+<span class="tag">Тема 5. ИПН</span>
 <h2>Индивидуальный подоходный налог (ИПН)</h2>
 
 <h3>Коротко о главном</h3>
@@ -697,7 +692,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n6">
-<span class="tag">Тема 6 · Социальный налог и социальные платежи</span>
+<span class="tag">Тема 6. Социальный налог и социальные платежи</span>
 <h2>Социальный налог, пенсионные взносы, соцотчисления, ОСМС</h2>
 
 <h3>Коротко о главном</h3>
@@ -810,7 +805,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n7">
-<span class="tag">Тема 7 · Специальные налоговые режимы</span>
+<span class="tag">Тема 7. Специальные налоговые режимы</span>
 <h2>СНР: самозанятые, упрощённая декларация, КФХ</h2>
 
 <h3>Коротко о главном</h3>
@@ -953,7 +948,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n8">
-<span class="tag">Тема 8 · Налог на добавленную стоимость</span>
+<span class="tag">Тема 8. Налог на добавленную стоимость</span>
 <h2>НДС-2026</h2>
 
 <h3>Коротко о главном</h3>
@@ -1066,7 +1061,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n9">
-<span class="tag">Тема 9 · Акцизы</span>
+<span class="tag">Тема 9. Акцизы</span>
 <h2>Акцизы</h2>
 
 <h3>Коротко о главном</h3>
@@ -1204,7 +1199,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n10">
-<span class="tag">Тема 10 · Земельный налог</span>
+<span class="tag">Тема 10. Земельный налог</span>
 <h2>Земельный налог юридических и физических лиц</h2>
 
 <h3>Коротко о главном</h3>
@@ -1299,7 +1294,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n11">
-<span class="tag">Тема 11 · Транспортный налог</span>
+<span class="tag">Тема 11. Транспортный налог</span>
 <h2>Налог на транспортные средства юридических и физических лиц</h2>
 
 <h3>Коротко о главном</h3>
@@ -1398,7 +1393,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n12">
-<span class="tag">Тема 12 · Налог на имущество</span>
+<span class="tag">Тема 12. Налог на имущество</span>
 <h2>Налог на имущество юридических и физических лиц</h2>
 
 <h3>Коротко о главном</h3>
@@ -1557,7 +1552,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n13">
-<span class="tag">Тема 13 · Налог на игорный бизнес</span>
+<span class="tag">Тема 13. Налог на игорный бизнес</span>
 <h2>Налог на игорный бизнес</h2>
 
 <h3>Коротко о главном</h3>
@@ -1672,7 +1667,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n14">
-<span class="tag">Тема 14 · Налоги недропользователей</span>
+<span class="tag">Тема 14. Налоги недропользователей</span>
 <h2>Специальные платежи и налоги недропользователей</h2>
 
 <h3>Коротко о главном</h3>
@@ -1873,7 +1868,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n15">
-<span class="tag">Тема 15 · Цифровизация и платежи в бюджет</span>
+<span class="tag">Тема 15. Цифровизация и платежи в бюджет</span>
 <h2>Цифровизация налогового администрирования и платежи в бюджет</h2>
 
 <h3>Коротко о главном</h3>
@@ -2017,7 +2012,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="srs">
-<span class="tag">Практика · СРС 1–13</span>
+<span class="tag">Практика. СРС 1–13</span>
 <h2>Практика: как решать СРС</h2>
 <p>Здесь нет готовых ответов на ваши варианты. Для каждой СРС: что требуется, какие нормы и ставки нужны, порядок решения, типичные ошибки и <b>полностью решённый пример на других числах</b> той же структуры. Свои числа подставляете сами.</p>
 <div class="ok"><b>Общий порядок для любой расчётной СРС:</b> 1) выписать «Дано / Требуется» и период; 2) скорректировать исходные данные на свой номер (как сказано в условии); 3) по каждой строке решить: входит в базу / не входит / облагается отдельно — и указать статью; 4) база × ставка; 5) вычесть то, что уже уплачено (авансы, текущие платежи); 6) назвать форму, срок сдачи и срок уплаты.</div>

@@ -7,11 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: спокойный учебник-тренер, коротко и по делу
-   IDEA: бухгалтерская книга — журнал проводок и Т-счета
-   PICTURE: большой Т-счёт с живой проводкой «Дт 1330 — Кт 3310»
-   COLOUR and TYPE: бумага книги, чернила, зелёная линовка, красный акцент на Кт; IBM Plex
-   LAYOUT: шапка с Т-счётом, липкая лента разделов, темы карточками с «показать решение» */
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfaf6,#14171a);--paper:light-dark(#ffffff,#1c2024);--ink:light-dark(#1d2226,#e7e9eb);--mut:light-dark(#5d666e,#9aa3ab);
 --rule:light-dark(#d9e6df,#2b3a33);--grn:light-dark(#0f6b4f,#5fd1a5);--red:light-dark(#b3261e,#ff8a80);--hl:light-dark(#eaf5ef,#1d2c26);--ylw:light-dark(#fff6d6,#2d2a1c)}
@@ -24,7 +19,7 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:0 0 10px;text-wrap:bal
 h3{font-size:19px;margin:26px 0 8px}h4{font-size:16px;margin:18px 0 6px}
 p{max-width:70ch}.mut{color:var(--mut)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
-.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.t{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px;box-shadow:none}
 .tacc{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink);margin-top:8px}
 .tacc div{padding:10px 12px;min-height:150px}.tacc div:first-child{border-right:3px solid var(--ink)}
 .tacc b{display:block;font-size:13px;color:var(--mut);font-weight:600}
@@ -64,19 +59,19 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:700px){.hero{grid-template-columns:1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
-</style>
+nav.scroll{overflow-x:auto;scrollbar-width:none}nav.scroll a{flex:none}a.btn{text-decoration:none}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="band"><div class="wrap">
  <h1>Финансовое моделирование: всё к экзамену 23 декабря</h1>
- <p>Ср 23.12 · 11:00. Конспект всех 15 тем: функции Excel, коэффициенты, TVM, DCF, NPV/IRR, CVP, решённые примеры и разбор СРСП.</p>
+ <p>Ср 23.12, 11:00. Конспект всех 15 тем: функции Excel, коэффициенты, TVM, DCF, NPV/IRR, CVP, решённые примеры и разбор СРСП.</p>
  <div class="facts"><span>15 тем</span><span>570 вопросов в квизе</span><span>15 реальных из Академо</span></div>
- <p><a class="btn" href="finmod-quiz.html">Открыть квиз →</a> <a class="btn" href="index.html" style="background:transparent;color:inherit">← На главную</a></p>
+ <p><a class="btn" href="finmod-quiz.html">Открыть квиз</a> <a class="btn" href="index.html" style="background:transparent;color:inherit">На главную</a></p>
 </div></header>
 <nav class="scroll" aria-label="Разделы"><a href="#n1">Т1 Введение в…</a><a href="#n2">Т2 Методы научных…</a><a href="#n3">Т3 Базовые функции для…</a><a href="#n4">Т4 Подготовка и…</a><a href="#n5">Т5 Вертикальный и…</a><a href="#n6">Т6 Анализ ликвидности,…</a><a href="#n7">Т7 Анализ деловой…</a><a href="#n8">Т8 Стоимость денег во…</a><a href="#n9">Т9 Построение денежных…</a><a href="#n10">Т10 Анализ безубыточности…</a><a href="#n11">Т11 Оценка эффективности…</a><a href="#n12">Т12 Сценарный анализ и…</a><a href="#n13">Т13 Прогнозирование…</a><a href="#n14">Т14 Визуализация…</a><a href="#n15">Т15 Итоговый проект</a><a href="#srs">Практика СРС</a><a href="#cheat">Шпаргалка</a></nav><main class="band"><div class="wrap">
 <section class="topic" id="n1">
-<span class="tag">Тема 1 · Введение в финансовое моделирование</span>
+<span class="tag">Тема 1. Введение в финансовое моделирование</span>
 <h2>Введение в финансово-экономическое моделирование в MS Excel</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -160,7 +155,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n2">
-<span class="tag">Тема 2 · Методы научных исследований в Excel</span>
+<span class="tag">Тема 2. Методы научных исследований в Excel</span>
 <h2>Методы научных исследований с использованием MS Excel</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -265,7 +260,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n3">
-<span class="tag">Тема 3 · Базовые функции Excel</span>
+<span class="tag">Тема 3. Базовые функции Excel</span>
 <h2>Базовые функции и формулы MS Excel</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -386,7 +381,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n4">
-<span class="tag">Тема 4 · Связь форм финансовой отчётности</span>
+<span class="tag">Тема 4. Связь форм финансовой отчётности</span>
 <h2>Связь форм финансовой отчётности (трёхформенная модель)</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -467,7 +462,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n5">
-<span class="tag">Тема 5 · Вертикальный и горизонтальный анализ</span>
+<span class="tag">Тема 5. Вертикальный и горизонтальный анализ</span>
 <h2>Вертикальный и горизонтальный анализ финансовой отчётности</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -564,7 +559,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n6">
-<span class="tag">Тема 6 · Ликвидность, платёжеспособность, устойчивость</span>
+<span class="tag">Тема 6. Ликвидность, платёжеспособность, устойчивость</span>
 <h2>Анализ ликвидности, платёжеспособности и финансовой устойчивости</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -668,7 +663,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n7">
-<span class="tag">Тема 7 · Деловая активность и рентабельность</span>
+<span class="tag">Тема 7. Деловая активность и рентабельность</span>
 <h2>Деловая активность (оборачиваемость) и рентабельность</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -748,7 +743,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n8">
-<span class="tag">Тема 8 · Стоимость денег во времени</span>
+<span class="tag">Тема 8. Стоимость денег во времени</span>
 <h2>Стоимость денег во времени: простые и сложные проценты, финансовые функции</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -827,7 +822,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n9">
-<span class="tag">Тема 9 · Оптимизация портфеля</span>
+<span class="tag">Тема 9. Оптимизация портфеля</span>
 <h2>Оптимизация инвестиционного портфеля (Марковиц) + округление и проценты</h2>
 <div class="box">По расписанию тема 9 — «денежные потоки и DCF», но лекция 9 и реальный тест к ней — про <b>портфель Марковица</b> и <b>округление/перевод процентов</b>. Поэтому здесь портфель и арифметика; DCF (FCFF, FCFE, WACC, терминальная стоимость) — в теме 10.</div>
 <h3>Коротко о главном</h3>
@@ -904,7 +899,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n10">
-<span class="tag">Тема 10 · Денежные потоки, NPV, IRR, PI, DCF</span>
+<span class="tag">Тема 10. Денежные потоки, NPV, IRR, PI, DCF</span>
 <h2>Денежные потоки и показатели проекта: NPV (ЧПС), IRR (ВСД), PI, DCF</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -994,7 +989,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n11">
-<span class="tag">Тема 11 · Окупаемость и безубыточность</span>
+<span class="tag">Тема 11. Окупаемость и безубыточность</span>
 <h2>Стартап: срок окупаемости PP/DPP, безубыточность и CVP-анализ</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -1072,7 +1067,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n12">
-<span class="tag">Тема 12 · Сценарии и оптимизация</span>
+<span class="tag">Тема 12. Сценарии и оптимизация</span>
 <h2>Сценарный анализ и чувствительность: Поиск решения, Диспетчер сценариев, Таблица данных, Подбор параметра</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -1132,7 +1127,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n13">
-<span class="tag">Тема 13 · Регрессия и прогнозирование</span>
+<span class="tag">Тема 13. Регрессия и прогнозирование</span>
 <h2>Регрессия и прогнозирование: ТЕНДЕНЦИЯ, ПРЕДСКАЗ, скользящее среднее, CAGR, ETS</h2>
 <h3>Коротко о главном</h3>
 <ul>
@@ -1200,7 +1195,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n14">
-<span class="tag">Тема 14 · Визуализация и дашборды</span>
+<span class="tag">Тема 14. Визуализация и дашборды</span>
 <h2>Визуализация данных и дашборды в Excel</h2>
 <div class="box">Отдельной лекции 14 в материалах нет (файл пуст). Тема собрана по СРС-4, СРС-6, СРСП-9 и СРС-14 (ESG-дашборд) + стандартные правила Excel (общепринято).</div>
 <h3>Коротко о главном</h3>
@@ -1262,7 +1257,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </section>
 
 <section class="topic" id="n15">
-<span class="tag">Тема 15 · Итоговый проект</span>
+<span class="tag">Тема 15. Итоговый проект</span>
 <h2>Итоговый интегрированный проект: финансовая модель инвестиционного проекта (ROS-2)</h2>
 <h3>Коротко о главном</h3>
 <ul>
