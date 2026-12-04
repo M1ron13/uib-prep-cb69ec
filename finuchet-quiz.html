@@ -45,7 +45,7 @@ const vq=n=>n+' '+(n%10===1&&n%100!==11?'вопрос':n%10>=2&&n%10<=4&&(n%100<
 function home(){clearInterval(tick);
  const cnt=k=>Q.filter(q=>k==='all'||q.t===k).length;
  const card=(k,cls='')=>`<button class="mode ${cls}" data-k="${k}"><b>${k==='all'?'Всё вперемешку':T[k]}</b><span>${vq(cnt(k))}${best[k]!=null?`, лучший результат ${best[k]}%`:''}</span></button>`;
- app.innerHTML=`<a class="back" href="index.html">Все предметы</a><h1>Финучёт: квиз к экзамену 15.12</h1><p class="mut">Выбери тему. После ответа сразу видно правильный вариант и объяснение, в конце раунда список ошибок.</p>
+ app.innerHTML=`<a class="back" href="index.html">Все предметы</a><h1>Финучёт: квиз к экзамену 15.12</h1>
  <div class="opts"><label>Вопросов за раунд: <select id="n"><option>10</option><option selected>20</option><option>40</option><option value="999">все</option></select></label>
  <label>Время на вопрос: <select id="tm"><option value="0">без таймера</option><option value="30">30 с</option><option value="60" selected>60 с</option><option value="90">90 с</option></select></label></div>
  <div class="grid">${card('exam','star')}${card('calc','star')}${card('all')}${Object.keys(T).filter(k=>k[0]==='t').map(k=>card(k)).join('')}</div>`;
