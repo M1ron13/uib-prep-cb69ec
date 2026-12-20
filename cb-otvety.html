@@ -11,7 +11,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .bar .x{border:0;background:none;color:var(--grn);font-size:15px;padding:4px 0}
 .bar .pos{flex:1;text-align:center;font-size:15px;color:var(--mut)}
 .bar .sc{font-size:15px}.g{color:var(--grn)}.r{color:var(--red)}
-.pg{height:3px;background:var(--rule)}.pg i{display:block;height:100%;width:0;background:var(--grn);transition:width .2s}
+.topw{position:sticky;top:0;z-index:6;background:var(--bg)}.pg{height:3px;background:var(--rule)}.pg i{display:block;height:100%;width:0;background:var(--grn);transition:width .2s}
 #scr{padding:12px 0 120px}
 .qn{font-size:13px;color:var(--mut);margin-bottom:4px}
 .qt{font-size:18px;font-weight:600;margin:0 0 12px;line-height:1.35}
@@ -49,7 +49,7 @@ td.a{width:42%;color:var(--grn);font-weight:600;cursor:pointer}td.a:not(.show){c
 .wl{font-size:15px}.wl .c{padding:8px 10px}
 .kbd{font-size:12px;color:var(--mut);text-align:center;margin-top:16px}
 </style></head><body>
-<div class="wrap"><div class="bar" id="bar"></div></div><div class="pg"><i id="pb"></i></div>
+<div class="topw"><div class="wrap"><div class="bar" id="bar"></div></div><div class="pg"><i id="pb"></i></div></div>
 <div class="wrap"><div id="scr"></div></div>
 <div class="dock" id="dock" hidden><div class="in" id="dk"></div></div>
 <script>
