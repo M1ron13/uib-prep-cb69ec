@@ -134,7 +134,7 @@ function check(q){
   if(run.mode=='err'){run.list.push(q.n);} // вернётся в конце круга
   $('fb').innerHTML=`<div class="fb r"><b>Неверно. Правильно: ${q.c.map(x=>L[x]).join(', ')}</b>${esc(q.t)}</div>`;
   dockFor(q);}
- hdr();}
+ hdr();const f=$('fb');if(f&&f.innerHTML){const y=f.getBoundingClientRect().bottom+scrollY-innerHeight+(document.getElementById('dock').hidden?16:90);if(y>scrollY)scrollTo({top:y,behavior:'smooth'});}}
 function next(){if(!run)return;run.i++;show();}
 function finish(){const m=run.mode;clearInterval(run.timer);$('pb').style.width='100%';
  const errs=Q.filter(q=>S.res[q.n]===0).length;
